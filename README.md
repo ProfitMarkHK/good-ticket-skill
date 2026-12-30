@@ -80,4 +80,4 @@ See [`SKILL.md`](SKILL.md) for the full definition, examples, and checklist.
 
 ## License
 
-MIT
+[MIT](LICENSE)
